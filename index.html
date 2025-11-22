@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart Abandonment Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="app">
+    <div class="head">
+      <div class="title">
+        <div class="logo">🛒</div>
+        <div>
+          <div class="h1">Cart Abandonment</div>
+          <div class="muted">Monitor & recover abandoned carts</div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="pill">Filter: <strong>Last 24h</strong></div>
+        <div class="pill">Channel: <strong>Email</strong></div>
+      </div>
+    </div>
+
+    <div class="summary">
+      <div class="stat">
+        <div class="num">128</div>
+        <div class="label">Abandoned</div>
+      </div>
+      <div class="stat">
+        <div class="num">64</div>
+        <div class="label">Emails Sent</div>
+      </div>
+      <div class="stat">
+        <div class="num">18</div>
+        <div class="label">Recovered</div>
+      </div>
+      <div class="stat">
+        <div class="num">$3,420</div>
+        <div class="label">Revenue</div>
+      </div>
+    </div>
+
+    <div class="list-head">
+      <div class="col name">Customer</div>
+      <div class="col products">Products</div>
+      <div class="col cart">Value</div>
+      <div class="col time">Since</div>
+      <div class="col items">Items</div>
+      <div class="col device">Device</div>
+      <div class="col email">Email</div>
+      <div class="col attempts">Tries</div>
+      <div class="col coupon">Coupon</div>
+      <div class="col segment">Segment</div>
+      <div class="col location">Location</div>
+      <div class="col action">Action</div>
+    </div>
+
+    <div class="list">
+      <!-- Sample Row 1 – High-value -->
+      <div class="row">
+        <div class="col name">
+          <div class="name-block">
+            <div class="avatar">VK</div>
+            <div>
+              <div class="name-1">Victor King</div>
+              <div class="muted">victor@vip.com</div>
+            </div>
+          </div>
+        </div>
+        <div class="col products">
+          <div class="product-list">
+            <div class="p">Laptop</div>
+            <div class="p">Monitor</div>
+          </div>
+        </div>
+        <div class="col cart">$450.00</div>
+        <div class="col time">4h 20m</div>
+        <div class="col items">2</div>
+        <div class="col device">Desktop</div>
+        <div class="col email"><span class="badge sent">Sent</span></div>
+        <div class="col attempts">1</div>
+        <div class="col coupon">—</div>
+        <div class="col segment">VIP</div>
+        <div class="col location">Abuja, NG</div>
+        <div class="col action">
+          <div class="btn">Resend</div>
+        </div>
+      </div>
+
+      <!-- Sample Row 2 – Long-abandoned -->
+      <div class="row">
+        <div class="col name">
+          <div class="name-block">
+            <div class="avatar">MS</div>
+            <div>
+              <div class="name-1">Mary Samuel</div>
+              <div class="muted">mary@example.com</div>
+            </div>
+          </div>
+        </div>
+        <div class="col products">
+          <div class="product-list">
+            <div class="p">Shoes</div>
+            <div class="p">Bag</div>
+          </div>
+        </div>
+        <div class="col cart">$95.00</div>
+        <div class="col time">2d 3h</div>
+        <div class="col items">2</div>
+        <div class="col device">Mobile</div>
+        <div class="col email"><span class="badge pending">Pending</span></div>
+        <div class="col attempts">0</div>
+        <div class="col coupon">—</div>
+        <div class="col segment">New</div>
+        <div class="col location">Lagos, NG</div>
+        <div class="col action">
+          <div class="btn ghost">View</div>
+        </div>
+      </div>
+
+      <!-- Sample Row 3 – Coupon-targeted -->
+      <div class="row">
+        <div class="col name">
+          <div class="name-block">
+            <div class="avatar">JD</div>
+            <div class="corr">
+              <div class="name-1">John Doe</div>
+              <div class="muted">john@demo.com</div>
+            </div>
+          </div>
+        </div>
+        <div class="col products">
+          <div class="product-list">
+            <div class="p">Headphones</div>
+          </div>
+        </div>
+        <div class="col cart">$75.00</div>
+        <div class="col time">6h 10m</div>
+        <div class="col items">1</div>
+        <div class="col device">Tablet</div>
+        <div class="col email"><span class="badge sent">Sent</span></div>
+        <div class="col attempts">2</div>
+        <div class="col coupon">SAVE15</div>
+        <div class="col segment">Returning</div>
+        <div class="col location">Port Harcourt, NG</div>
+        <div class="col action">
+          <div class="btn">Follow-up</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
